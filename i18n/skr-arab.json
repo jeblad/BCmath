@@ -1,0 +1,31 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"bcmath-desc": "Lua ماڈیولاں کوں مرضی درستگی حساب فراہم کریندا ہے",
+	"bcmath-check-not-implemented": "فعالیت “$1” اڄاں تائیں لاگو کائنی کیتی ڳئی!",
+	"bcmath-check-self-nan": "“self” دی درست قدر کائنی",
+	"bcmath-check-operand-nan": "آپریٹر “$1” آپرینڈ “$2” نال درست قدر کائنی رکھدا",
+	"bcmath-add-singlesided-infinite": "ݙو قدراں شامل کیتیاں جتھاں ہک لامحدود ہے",
+	"bcmath-add-opposite-infinites": "مخالف سمت دیاں ݙو لامحدود قدراں شامل کیتیاں",
+	"bcmath-add-similar-infinites": "ملدی سمت دیاں ݙو لامحدود قدراں شامل کیتیاں",
+	"bcmath-sub-singlesided-infinite": "ݙو قدراں گھٹائیاں جتھاں ہک لامحدود ہے",
+	"bcmath-sub-opposite-infinites": "مخالف سمت دیاں ݙو لامحدود قدراں گھٹائیاں",
+	"bcmath-sub-similar-infinites": "ملدی سمت دیاں ݙو لامحدود قدراں گھٹائیاں",
+	"bcmath-mul-infinite-and-zero": "لامحدود تے صفر ضرب کیتے",
+	"bcmath-mul-opposite-infinites": "مخالف سمت دیاں ݙو لامحدود قدراں ضرب کیتیاں",
+	"bcmath-mul-similar-infinites": "ملدی سمت دیاں ݙو لامحدود قدراں ضرب کیتیاں",
+	"bcmath-div-divisor-infinite": "لامحدود مقسوم علیہ نال تقسیم کیتا",
+	"bcmath-div-divisor-zero": "صفر مقسوم علیہ نال تقسیم کیتا",
+	"bcmath-div-dividend-infinite": "لامحدود مقسوم نال تقسیم کیتا",
+	"bcmath-mod-divisor-infinite": "لامحدود مقسوم کنندہ نال ماڈیولس",
+	"bcmath-mod-divisor-zero": "صفر مقسوم کنندہ نال ماڈیولس",
+	"bcmath-mod-dividend-infinite": "لامحدود مقسوم نال ماڈیولس",
+	"bcmath-pow-exponent-zero": "صفر ایکسپوننٹ نال پاور",
+	"bcmath-pow-base-one": "ہک بیس نال طاقت",
+	"bcmath-powmod-divisor-zero": "صفر مقسوم علیہ نال پاور موڈ",
+	"bcmath-powmod-exponent-negative": "منفی ایکسپونینٹ نال پاور موڈ",
+	"bcmath-sqrt-operand-negative": "منفی آپرینڈ نال جذر"
+}
